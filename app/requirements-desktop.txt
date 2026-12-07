@@ -1,0 +1,4 @@
+kivy
+pillow
+kivy_garden.mapview
+requests

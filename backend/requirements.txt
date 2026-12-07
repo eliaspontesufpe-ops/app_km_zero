@@ -1,0 +1,7 @@
+Flask>=3.0,<4
+mysql-connector-python>=9,<10
+python-dotenv>=1,<2
+certifi>=2024.0
+google-auth>=2,<3
+gunicorn>=22,<24
+requests>=2.31,<3
