@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# IDEs
+.idea/
+.vscode/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+credentials.json
+client_secret*.json
+service-account*.json
+
+# Compilacao Android
+.buildozer/
+bin/
+build/
+dist/
+*.apk
+*.aab
+
+# Cache e backups
+cache/
+backup*/
+*.bak
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
